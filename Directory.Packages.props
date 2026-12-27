@@ -1,6 +1,6 @@
 <Project>
   <ItemGroup>
-    <PackageVersion Include="ghul.runtime" Version="64.6.0" />
-    <PackageVersion Include="ghul.analysis.protocol" Version="97.21.0" />
+    <PackageVersion Include="ghul.runtime" Version="64.7.1" />
+    <PackageVersion Include="ghul.analysis.protocol" Version="97.27.0" />
   </ItemGroup>
 </Project>
